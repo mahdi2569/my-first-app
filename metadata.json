@@ -1,0 +1,6 @@
+{
+  "name": "FocusFlow",
+  "description": "Futuristic productivity app with Focus Timer, Kanban Board, Task Management, Calendar Agenda, XP Level Gamification & Achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
